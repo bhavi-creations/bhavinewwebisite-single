@@ -525,6 +525,39 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; letter-s
   .floaters { right: 31px; bottom: 100px; }
 }
 
+/* ============ MOBILE OVERFLOW GUARD (320px and up) ============
+   Entry animations start off-canvas (gsap x:±40..80, rotateY) and the about
+   orbit is 120% wide; on phones that widened the page past the screen.
+   overflow-x:clip trims the sides without creating a scroll container, so
+   ScrollTrigger pins, sticky elements and vertical scrolling keep working. */
+main, main > section, .ftr { max-width: 100%; overflow-x: clip; }
+@supports not (overflow-x: clip) {
+  main > section:not(.services):not(.work):not(.process), .ftr { overflow-x: hidden; }
+}
+@media (max-width: 640px) {
+  .contact-grid, .about-grid { min-width: 0; }
+  .contact-grid > *, .about-grid > * { min-width: 0; }
+  .contact-title { font-size: clamp(40px, 13vw, 64px); }
+  .ci { padding: 14px 16px; gap: 12px; }
+  .form { padding: 22px 16px; border-radius: 24px; }
+}
+/* Long single words ("Remember.", "Rare", footer wordmark) must fit 320px+ screens */
+@media (max-width: 440px) {
+  .hero-title { font-size: clamp(28px, 9.6vw, 42px); }
+}
+@media (max-width: 480px) {
+  .mf-rare { font-size: 20vw; }
+  .ftr-big span { white-space: normal; font-size: 9.6vw; line-height: .95; }
+}
+@media (max-width: 360px) {
+  .hero-acts { flex-direction: column; }
+  .hero-acts .btn { width: 100%; }
+  .stats-grid { gap: 8px; }
+  .stat { padding: 18px 12px; }
+  .stat strong { font-size: 30px; }
+  .ci i { width: 40px; height: 40px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
 }
