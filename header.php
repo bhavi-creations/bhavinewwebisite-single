@@ -308,17 +308,13 @@ header('Cache-Control: no-cache, must-revalidate');
 }
 </script>
 
-
-
-
-
-
-
-
-
-
-
-
+<!-- google tag -->
+ <script async src="https://www.googletagmanager.com/gtm.js?id=G-DWS4V98M9N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 </head>
 
