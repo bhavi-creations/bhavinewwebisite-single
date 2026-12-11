@@ -17,6 +17,7 @@ $wa = 'https://api.whatsapp.com/send?phone=' . $CONTACT['phone_raw'];
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bhavi Creations Private Limited — Premium Branding & Creative Agency</title>
   <meta name="description" content="Bhavi Creations is a premium branding & creative agency in Kakinada. Branding, websites, creative content, digital marketing and offline advertising that deliver real results.">
+  <meta name="facebook-domain-verification" content="ejtg8kxft50vtl2k3pzhtdwerm9gtj" />
   <meta name="theme-color" content="#05070a">
   <link rel="icon" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
