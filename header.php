@@ -16,6 +16,8 @@ header('Cache-Control: no-cache, must-revalidate');
   <title><?= $isWorksPage ? 'Portfolio | Bhavi Creations' : 'Bhavi Creations Private Limited' ?></title>
 
   <meta name="description" content="Where Vision Shapes Reality. PRception merges technical precision and creative influence for brands demanding market authority.">
+  
+  <meta name="facebook-domain-verification" content="ejtg8kxft50vtl2k3pzhtdwerm9gtj" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
