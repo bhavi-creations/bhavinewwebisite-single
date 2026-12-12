@@ -106,7 +106,8 @@
       <p class="footer_new_section_copyright">
 
         © 2022 Bhavi Creations Pvt Ltd. All Rights Reserved.
-        <a href="https://bhavicreations.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #ffffff">Design with love @</a>
+        <span style="opacity:.5;margin:0 6px">|</span><a href="privacy-policy.php" style="color:#ffffff;text-decoration:underline">Privacy &amp; Policy</a>
+        <span style="opacity:.5;margin:0 6px">|</span><a href="https://bhavicreations.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #ffffff">Design with love @</a>
         <img src="assets\img\Bhavi_Branding_Stamp.png" class="img-fluid brand_image" style="width:60px;height:60px" alt=""></a>
       </p>
     </div>
