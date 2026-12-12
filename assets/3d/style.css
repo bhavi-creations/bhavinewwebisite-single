@@ -460,6 +460,9 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; letter-s
 .ftr-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 26px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 .ftr-bottom p { margin: 0; }
 .ftr-stamp { display: flex; align-items: center; gap: 10px; }
+.ftr-sep { margin: 0 8px; opacity: .4; }
+.ftr-legal { color: var(--gold-2); transition: color .3s; }
+.ftr-legal:hover { color: var(--ink); text-decoration: underline; }
 
 /* ============ FLOATERS ============ */
 .floaters { position: fixed; right: 31px; bottom: 106px; z-index: 900; display: flex; flex-direction: column-reverse; gap: 12px; align-items: flex-end; }

@@ -51,43 +51,7 @@ $wa = 'https://api.whatsapp.com/send?phone=' . $CONTACT['phone_raw'];
 <div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"><em></em></span></div>
 <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
 
-<!-- ============ HEADER ============ -->
-<header class="hdr" id="hdr">
-  <a href="#home" class="hdr-logo" aria-label="Bhavi Creations — Home">
-    <img src="assets/3d/logo-white.svg" alt="Bhavi Creations" width="150" height="53">
-  </a>
-  <nav class="hdr-nav" id="nav" aria-label="Main">
-    <a href="#home" data-nav="home">Home</a>
-    <a href="#about" data-nav="about">About</a>
-    <a href="#services" data-nav="services">Services</a>
-    <a href="#work" data-nav="work">Work</a>
-    <a href="our_works.php">Portfolio</a>
-    <a href="#packages" data-nav="packages">Packages</a>
-    <a href="#contact" data-nav="contact">Contact</a>
-    <a href="<?= e($CONTACT['login']) ?>">Login</a>
-  </nav>
-  <a href="<?= e($wa) ?>" target="_blank" rel="noopener" class="btn btn-gold hdr-cta" data-magnetic>
-    <span>Let's Talk</span><i class="bi bi-arrow-up-right"></i>
-  </a>
-  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
-</header>
-
-<div class="menu" id="menu" aria-hidden="true">
-  <nav>
-    <a href="#home"><small>01</small>Home</a>
-    <a href="#about"><small>02</small>About</a>
-    <a href="#services"><small>03</small>Services</a>
-    <a href="#work"><small>04</small>Work</a>
-    <a href="our_works.php"><small>05</small>Portfolio</a>
-    <a href="#packages"><small>06</small>Packages</a>
-    <a href="#contact"><small>07</small>Contact</a>
-    <a href="<?= e($CONTACT['login']) ?>"><small>08</small>Login</a>
-  </nav>
-  <div class="menu-foot">
-    <a href="tel:+<?= e($CONTACT['phone_raw']) ?>"><?= e($CONTACT['phone']) ?></a>
-    <a href="mailto:<?= e($CONTACT['email']) ?>"><?= e($CONTACT['email']) ?></a>
-  </div>
-</div>
+<?php $isHome = true; include __DIR__ . '/partials/site-header.php'; ?>
 
 <main id="smooth">
 
@@ -412,35 +376,7 @@ $wa = 'https://api.whatsapp.com/send?phone=' . $CONTACT['phone_raw'];
 
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer class="ftr" data-scene="footer">
-  <div class="ftr-big" aria-hidden="true"><span data-text="BHAVI CREATIONS">BHAVI CREATIONS</span></div>
-  <div class="wrap ftr-grid">
-    <div class="ftr-brand">
-      <img src="assets/3d/logo-white.svg" alt="Bhavi Creations" width="200" height="71">
-      <p>We are a premium branding &amp; creative agency, helping businesses stand out, attract customers and grow.</p>
-      <div class="socials">
-        <?php foreach ($SOCIALS as $s): ?>
-        <a href="<?= e($s[2]) ?>" target="_blank" rel="noopener noreferrer" aria-label="<?= e($s[0]) ?>" data-magnetic><i class="bi <?= e($s[1]) ?>"></i></a>
-        <?php endforeach; ?>
-      </div>
-    </div>
-    <div class="ftr-col">
-      <h6>Explore</h6>
-      <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="our_works.php">Portfolio</a><a href="#packages">Packages</a>
-    </div>
-    <div class="ftr-col">
-      <h6>Contact</h6>
-      <p><i class="bi bi-geo-alt"></i> <?= e($CONTACT['address']) ?></p>
-      <a href="tel:+<?= e($CONTACT['phone_raw']) ?>"><i class="bi bi-telephone"></i> <?= e($CONTACT['phone']) ?></a>
-      <a href="mailto:<?= e($CONTACT['email']) ?>"><i class="bi bi-envelope"></i> <?= e($CONTACT['email']) ?></a>
-    </div>
-  </div>
-  <div class="wrap ftr-bottom">
-    <p>© 2022 Bhavi Creations Pvt Ltd. All Rights Reserved.</p>
-    <p class="ftr-stamp">Designed with love @ <img src="assets/img/Bhavi_Branding_Stamp.png" alt="Bhavi Branding" width="44" height="44"></p>
-  </div>
-</footer>
+<?php include __DIR__ . '/partials/site-footer.php'; ?>
 
 <!-- floating widgets -->
 <div class="floaters">
